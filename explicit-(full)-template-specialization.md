@@ -52,7 +52,7 @@ specialization declaration은 implicit instantiate을 포함해서 첫번째로 
     template<class T> void sort(Array<T>& v) {} // primary template
 
     void f(Array<String>& v) {
-        sort(v); // instantiated "Array<String>&" here !!
+        sort(v); // instantiated "void sort(Array<String>&)" here !!
     }
 
     template<>

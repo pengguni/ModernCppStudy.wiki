@@ -72,12 +72,11 @@ declare만 하고 define하지 않아도 다른 incomplete type처럼 사용할 
     template<> void sort(Array<int>&); // explicit specialization T=int
                     // No need to write "template void sort<int>(Array<int>&)" - WHY??
 
-같은 이름과 같은 arg list를 가진 function specialization은 specialization이 아니다.
-inline으로 선언된 경우, primary의 inline여부와 상관없이 inline이다.
-function template, member function template, implicitly instantiated되는 class template의 member function의 specialization에는 [[Default function argument]]를 사용할 수 없다.
-friend는 못쓴다.
-primary template이 'noexcept(false)' exception specification을 가진 경우에는 specialization도 호환 가능한 exception specification을 가져야 한다.
+- 같은 이름과 같은 arg list를 가진 function specialization은 specialization이 아니다.
+- inline으로 선언된 경우, primary의 inline여부와 상관없이 inline이다.
+- function template, member function template, implicitly instantiated되는 class template의 member function의 specialization에는 [[Default function argument]]를 사용할 수 없다.
+- friend는 못쓴다.
+- primary template이 'noexcept(false)' exception specification을 가진 경우에는 specialization도 호환 가능한 exception specification을 가져야 한다.
 
 ## Members of specializations
-
 

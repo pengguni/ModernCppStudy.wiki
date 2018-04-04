@@ -70,7 +70,7 @@ declare만 하고 define하지 않아도 다른 incomplete type처럼 사용할 
     template<class T> Array() {};
     template<class T> void sort(Array<T>& v); // primary template
     template<> void sort(Array<int>&); // explicit specialization T=int
-                                         // No need to write "template void sort<int>(Array<int>&)" - WHY??
+                    // No need to write "template void sort<int>(Array<int>&)" - WHY??
 
 같은 이름과 같은 arg list를 가진 function specialization은 specialization이 아니다.
 inline으로 선언된 경우, primary의 inline여부와 상관없이 inline이다.

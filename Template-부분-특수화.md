@@ -1,5 +1,6 @@
 # 참고자료
 http://en.cppreference.com/w/cpp/language/partial_specialization
+https://en.wikipedia.org/wiki/Partial_template_specialization
 
 # 정리
 ## 의미

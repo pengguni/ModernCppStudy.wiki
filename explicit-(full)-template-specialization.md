@@ -4,7 +4,7 @@ http://en.cppreference.com/w/cpp/language/template_specialization
 # 정리
 
 ## 의미
-template code를 template argument에 따라 다른 code를 사용하고 싶을 때 쓴다.
+template code를 특정 template argument set에 따라 다른 code를 사용하고 싶을 때 쓴다.
 
 ## Syntax
 

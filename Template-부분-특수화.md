@@ -4,7 +4,7 @@ https://en.wikipedia.org/wiki/Partial_template_specialization
 
 # 정리
 ## 의미
-Template에서 일부 type을 특정한 type으로 가진 경우에 대한 template을 생성한다.
+Template에서 일부 parameter를 특정한 type으로 가진 경우에 대한 template을 생성한다.
 
 ## Syntax
 `template<parameter_list> class-key class-head-name <arg_list> declaration`
